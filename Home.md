@@ -1,3 +1,5 @@
+![](https://github.com/TechWriterPragya/expert-journey/blob/main/red-matrix-5031496_960_720.jpg)
+
 Welcome to the expert-journey wiki! hi my name is pradnya
 
 
